@@ -1,4 +1,4 @@
-# Analisi dei Campi Elettromagnetici – MATLAB
+# MATLAB_Electromagnetic_Fields_Analysis Exercises Collection
 
 ## Versione Italiana
 ### Normativa / Regolamentazione delle TLC - Analisi di Campi Elettromagnetici in MATLAB
