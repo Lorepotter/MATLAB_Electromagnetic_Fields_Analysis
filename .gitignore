@@ -1,0 +1,19 @@
+# MATLAB
+*.asv
+*.m~
+*.slxc
+*.mex*
+*.mat
+*.fig
+*.mlx.autosave
+# MATLAB generated folders
+slprj/
+codegen/
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Temporary files
+*.tmp
+*.bak
