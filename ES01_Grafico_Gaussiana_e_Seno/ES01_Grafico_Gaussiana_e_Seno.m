@@ -8,7 +8,7 @@ y2 = sin(x2);
 figure;
 plot(x1, y1, "g");
 hold on;
-plot(x2, y2, "r");
+plot(x2, y2, "w");
 hold off;
 title("Gaussiana e seno");
 xlabel("asse x");
