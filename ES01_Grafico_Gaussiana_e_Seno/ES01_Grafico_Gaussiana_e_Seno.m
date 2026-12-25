@@ -1,0 +1,16 @@
+clc;
+clear;
+close all;
+x1 = linspace(-10, 10, 100);
+x2 = linspace(0, 2*pi, 100);
+y1 = exp(-x1.^2/4);
+y2 = sin(x2);
+figure;
+plot(x1, y1, "g");
+hold on;
+plot(x2, y2, "r");
+hold off;
+title("Gaussiana e seno");
+xlabel("asse x");
+ylabel("asse y");
+grid on;
